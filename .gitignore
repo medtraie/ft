@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Builds and artifacts
+dist/
+build/
+coverage/
+.cache/
+.eslintcache
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Environment
+.env
+.env.*
+*.local
+
+# Editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Server runtime data
+server/data.json
